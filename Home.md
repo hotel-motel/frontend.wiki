@@ -4,5 +4,6 @@ This application provides client side of HotelMotel application to connect [Appl
 
 ### Setup
 1. [Used tools](https://github.com/hotel-motel/frontend/wiki/Used-tools)
-3. [Installation](https://github.com/hotel-motel/frontend/wiki/Installation)
-5. [Run](https://github.com/hotel-motel/frontend/wiki/Run)
+2. [Installation](https://github.com/hotel-motel/frontend/wiki/Installation)
+3. [Run](https://github.com/hotel-motel/frontend/wiki/Run)
+4. [Configuration](https://github.com/hotel-motel/frontend/wiki/Configuration)
